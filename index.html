@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids Gaming Site</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="data/branding.json">
+</head>
+<body>
+  <header>
+    <img id="brand-logo" src="" alt="Site Logo" />
+    <nav>
+      <ul>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="hero">
+      <h1 id="site-slogan">Welcome to the Kids Gaming Site!</h1>
+      <!-- TODO: student exercise: Replace slogan dynamically from branding.json -->
+    </section>
+    <section id="games">
+      <h2>Game List</h2>
+      <div id="game-list"></div>
+      <!-- TODO: student exercise: Populate games dynamically from games.json -->
+    </section>
+  </main>
+  <footer>
+    <div id="social-links"></div>
+    <address id="contact-info" itemscope itemtype="https://schema.org/Organization">
+      <span itemprop="name"></span>
+      <a itemprop="email"></a>
+      <span itemprop="telephone"></span>
+    </address>
+  </footer>
+  <script src="scripts.js"></script>
+</body>
+</html>

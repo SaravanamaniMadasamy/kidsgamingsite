@@ -1,0 +1,54 @@
+/* Branding variables injected from branding.json */
+:root {
+  --primary: #FFDF00;
+  --secondary: #004040;
+  --bg: #fff;
+  --text: #222;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--primary);
+  padding: 1rem;
+}
+header img {
+  height: 48px;
+  border-radius: 12px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  color: var(--secondary);
+  text-decoration: none;
+  font-weight: bold;
+}
+#hero {
+  text-align: center;
+  margin: 2rem 0;
+}
+#game-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+footer {
+  background: var(--secondary);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+/* TODO: student exercise: Add focus states and responsive tweaks */
